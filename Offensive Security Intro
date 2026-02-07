@@ -1,0 +1,64 @@
+🛡️ Offensive Security Introduction — TryHackMe
+
+Platform: TryHackMe
+Room: Offensive Security Intro
+Difficulty: Beginner
+Focus: Ethical hacking fundamentals
+
+🎯 Objective of the Lab
+
+The purpose of this lab was to introduce the core concept of offensive security, how attackers think, and how ethical hackers simulate real-world attacks to identify vulnerabilities before malicious actors do.
+
+🧠 Key Concepts Learned
+
+Difference between offensive security and defensive security
+
+The role of an ethical hacker / penetration tester
+
+Understanding attack paths rather than isolated vulnerabilities
+
+Importance of authorization and legal scope in security testing
+
+🧪 Practical Skills & Takeaways
+
+Learned how ethical hacking labs are structured
+
+Understood how attackers exploit misconfigurations
+
+Gained familiarity with TryHackMe’s hands-on learning environment
+
+Improved threat-thinking mindset (how systems are abused, not just used)
+
+🔐 Security & Ethics Emphasis
+
+This lab reinforced that:
+
+Offensive security must always be authorized
+
+Skills should be used for defensive improvement, not exploitation
+
+Documentation and reporting are as important as technical execution
+
+🛠️ Tools & Environment
+
+TryHackMe web-based lab environment
+
+Browser-based interaction
+
+No local exploitation tools required for this room
+
+📌 Reflection
+
+This lab helped build a foundation for further learning in:
+
+Penetration testing
+
+Red teaming
+
+Blue team defense through attacker awareness
+
+It also strengthened my motivation to continue hands-on cybersecurity training alongside structured learning (e.g., CS50, Security+, etc.).
+
+📚 Room Link
+
+https://tryhackme.com/room/offensivesecurityintro
